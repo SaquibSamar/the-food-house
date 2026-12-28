@@ -421,7 +421,7 @@ button {
   }
 
   .food-image {
-    height: 220px;
+    height: 200px;
   }
 
   .category-list {
@@ -436,6 +436,6 @@ button {
 
 @media (max-width: 600px) {
   .image-placeholder {
-    font-size: 35px;
+    font-size: 30px;
   }
 }
