@@ -416,13 +416,39 @@ button {
   }
 
   .food-grid {
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
 
-  .food-image {
-    height: 200px;
-  }
+.food-image {
+  height: 130px;
+}
+
+.food-info {
+  padding: 10px;
+}
+
+.food-title-row {
+  flex-direction: column;
+  gap: 3px;
+}
+
+.food-title-row h3 {
+  font-size: 15px;
+}
+
+.food-price {
+  font-size: 13px;
+}
+
+.food-description {
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.food-category {
+  font-size: 9px;
+}
 
   .category-list {
     gap: 8px;
